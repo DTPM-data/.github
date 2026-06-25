@@ -1,41 +1,41 @@
 # DTPM Data
 
-Repositorio organizacional destinado al desarrollo y almacenamiento de proyectos relacionados con análisis de datos, ingeniería de datos y herramientas analíticas utilizadas en el contexto operacional del transporte público.
+Repositorio destinado al desarrollo y mantenimiento de proyectos relacionados con el cálculo de indicadores, automatización de procesos y desarrollo de herramientas para el análisis de datos en el contexto del transporte público.
 
-La organización busca centralizar código, consultas y recursos técnicos asociados a distintos procesos analíticos e iniciativas de desarrollo de datos.
+El objetivo es centralizar el código fuente, la documentación y los recursos técnicos asociados a distintos procesos analíticos, facilitando su mantenimiento, reutilización y evolución.
 
-## Contenido esperado
+## Contenido
 
-En esta organización se almacenarán progresivamente proyectos relacionados con:
+Este repositorio albergará progresivamente proyectos relacionados con:
 
-* análisis de datos operacionales
-* consultas SQL analíticas
-* procesos ETL y automatización
-* modelos y procesamiento de datos
-* dashboards y visualización
-* aplicaciones web internas
-* herramientas de monitoreo
-* iniciativas de ingeniería y plataforma de datos
+* Procesos de cálculo de indicadores operacionales.
+* Automatización de procesos de análisis de datos.
+* Desarrollo de herramientas internas para apoyo analítico.
+* Procesamiento y transformación de datos.
+* Consultas SQL y validación de información.
+* Aplicaciones para visualización y revisión de datos.
+* Proyectos de ingeniería y gestión de datos.
 
 ## Tecnologías utilizadas
 
-Algunas tecnologías utilizadas en los distintos proyectos incluyen:
+Dependiendo de cada proyecto, podrán utilizarse tecnologías como:
 
 * Python
 * SQL
 * PostgreSQL
-* AWS
 * Power BI
-* Docker
 * Django
-* Git/GitHub
+* Docker
+* AWS
+* Git y GitHub
 
 ## Objetivo
 
-Mantener un espacio estructurado para organizar desarrollos técnicos, facilitar la reutilización de código y mejorar la trazabilidad de procesos analíticos y proyectos de datos.
+Mantener un repositorio organizado que concentre los distintos desarrollos técnicos relacionados con el cálculo de indicadores y el análisis de datos, promoviendo buenas prácticas de desarrollo, documentación y reutilización del código.
 
 ---
 
 **Denis Bravo**
 Ingeniero Físico
 Analista de Datos – DTPM
+

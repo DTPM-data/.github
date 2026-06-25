@@ -36,6 +36,6 @@ Mantener un repositorio organizado que concentre los distintos desarrollos técn
 ---
 
 **Denis Bravo**
-Ingeniero Físico
+Ingeniero Físico, 
 Analista de Datos – DTPM
 
